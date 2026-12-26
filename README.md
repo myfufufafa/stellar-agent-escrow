@@ -21,6 +21,11 @@ combined into one agent-commerce stack:
    client verifies integrity before co-signing release. Enforcement is
    Stellar's native account thresholds — no custom contract to audit.
 
+## Demo video
+
+85-second walkthrough (problem, architecture, live testnet demo output,
+tests, on-chain evidence): [docs/demo.mp4](docs/demo.mp4)
+
 ## Judges: 60-second verification
 
 ```bash
